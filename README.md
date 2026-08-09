@@ -17,7 +17,7 @@ A professional batch file renaming tool with safety features including preview, 
 2. Double-click to run (no installation needed)
 3. Follow the on-screen prompts
 
-## 🛠️ For Developers
+## For Developers
 
 ### Requirements
 - Python 3.6+
