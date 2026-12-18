@@ -13,7 +13,7 @@ A professional batch file renaming tool with safety features including preview, 
 
 ## Quick Start
 
-1. Download the `.exe` from [Releases]([https://github.com/DewS-9/smart-file-renamer/releases](https://github.com/DewS-9/smart-file-renamer/blob/main/dist/SmartFileRenamer.exe))
+1. Download the `.exe` from [Releases](https://github.com/DewS-9/smart-file-renamer/blob/main/dist/SmartFileRenamer.exe)
 2. Double-click to run (no installation needed)
 3. Follow the on-screen prompts
 
