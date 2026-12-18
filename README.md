@@ -25,7 +25,7 @@ A professional batch file renaming tool with safety features including preview, 
 
 ### Run from Source
 ```bash
-python your_script.py
+python test_renaming_files.py
 ```
 
 ## How to Use
